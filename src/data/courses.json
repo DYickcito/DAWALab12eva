@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "nombre": "React Avanzado",
+    "categoria": "Frontend",
+    "duracion": 40,
+    "descripcion": "Domina hooks avanzados, patrones de renderizado, zustand y optimización de rendimiento.",
+    "estado": "Activo"
+  },
+  {
+    "id": 2,
+    "nombre": "Node.js & Microservicios",
+    "categoria": "Backend",
+    "duracion": 50,
+    "descripcion": "Desarrolla APIs escalables con NestJS, Docker, colas de mensajería y arquitectura limpia.",
+    "estado": "En Progreso"
+  },
+  {
+    "id": 3,
+    "nombre": "Flutter para Móviles",
+    "categoria": "Mobile",
+    "duracion": 45,
+    "descripcion": "Construye aplicaciones nativas multiplataforma hermosas con control de estados avanzados.",
+    "estado": "Finalizado"
+  },
+  {
+    "id": 4,
+    "nombre": "Kubernetes para DevOps",
+    "categoria": "DevOps",
+    "duracion": 35,
+    "descripcion": "Despliega, escala y gestiona contenedores en clústeres de alta disponibilidad.",
+    "estado": "Activo"
+  },
+  {
+    "id": 5,
+    "nombre": "Introducción a Machine Learning",
+    "categoria": "AI",
+    "duracion": 60,
+    "descripcion": "Aprende regresiones, redes neuronales y modelos predictivos prácticos usando Python.",
+    "estado": "En Progreso"
+  },
+  {
+    "id": 6,
+    "nombre": "Bases de Datos NoSQL",
+    "categoria": "Database",
+    "duracion": 30,
+    "descripcion": "Diseña modelos de datos eficientes con MongoDB, Redis y Cassandra para alto tráfico.",
+    "estado": "Finalizado"
+  },
+  {
+    "id": 7,
+    "nombre": "Rust para Sistemas",
+    "categoria": "Backend",
+    "duracion": 50,
+    "descripcion": "Curso enfocado en aprender y dominar Rust para Sistemas aplicando estándares actuales del sector tecnológico.",
+    "estado": "Activo"
+  }
+]
